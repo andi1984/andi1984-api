@@ -116,6 +116,30 @@ LINKS: tuple[Link, ...] = (
 # List order is display order; every listed project is shown on andi1984.dev/portfolio.
 PROJECTS: tuple[Project, ...] = (
     Project(
+        id="clubpub",
+        name="ClubPub",
+        tagline="Every local club gets its own profile in the Fediverse.",
+        description=(
+            "An open-source server for sports clubs, music societies and volunteer fire "
+            "brigades. People follow their club from Mastodon or Mobilizon and see new events "
+            "in their timeline, or subscribe to them in a calendar. No app, no tracking. It is "
+            "in development towards a pilot with clubs in the Saarland and not yet ready for "
+            "production use."
+        ),
+        homepage="https://viberfasend.github.io/clubpub/",
+        repository="https://github.com/viberfasend/clubpub",
+        ai_assisted=True,
+        category="SocialNetworkingApplication",
+        tech=("Rust", "axum", "SQLite", "ActivityPub"),
+        platforms=("Web", "Fediverse"),
+        license="AGPL-3.0-only",
+        languages=("English", "German"),
+        facts=(
+            Fact(label="Status", value="Pilot in development"),
+            Fact(label="Feeds", value="iCal, RSS, map"),
+        ),
+    ),
+    Project(
         id="feedrico",
         name="Feedrico",
         tagline="All your favourite sites, in one calm place.",
